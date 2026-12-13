@@ -1,0 +1,15 @@
+export const skills = [
+  "React",
+  "Node.js",
+  "JavaScript",
+  "TypeScript",
+  "Tailwind CSS",
+  "C++",
+  "Java",
+  "Python",
+  "MySQL",
+  "Express.js",
+  "Git & GitHub",
+  "AWS",
+  "Figma",
+];
