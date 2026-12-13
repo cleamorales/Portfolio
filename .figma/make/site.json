@@ -1,0 +1,10 @@
+{
+  "description": "A visually inspired portfolio webpage that helps creatives showcase their work, highlight their skills, and make a memorable impression on potential clients and employers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

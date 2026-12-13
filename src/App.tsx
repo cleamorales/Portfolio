@@ -9,7 +9,7 @@ const projects = [
     stack: ["C++", "SQLite"],
     image: "/paycheckImg.png",
     alt: "Numbers",
-    github: "https://github.com/cleamorales/paycheck-calculator",
+    github: "https://github.com/cleamorales/payroll-calculator",
   },
   {
     title: "Study Behavior Tracker",
@@ -17,7 +17,7 @@ const projects = [
     description:
       "A personal productivity tool that allows users to log daily study hours, sleep, workouts, focus, and mood. It organizes data over time, tracks progress, highlights trends, and helps users identify patterns in their habits to improve productivity and wellness.",
     stack: ["React", "Node.js", "MySQL", "Express"],
-    image: "/studytrackerImg.jpeg",
+    image: "/studytrackerImg.png",
     alt: "studying",
     github: "https://github.com/cleamorales/study-tracker",
   },
